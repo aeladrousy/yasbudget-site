@@ -18,13 +18,16 @@
   .updated { color: #666; margin-top: 0; }
   ul { padding-left: 1.25rem; }
   a { color: #0b57d0; }
-  @media (prefers-color-scheme: dark) { a { color: #7cacf8; } .updated { color: #aaa; } }
+  @media (prefers-color-scheme: dark) {
+    a { color: #7cacf8; }
+    .updated { color: #aaa; }
+  }
 </style>
 </head>
 <body>
 
 <h1>Privacy Policy — YasBudget</h1>
-<p class="updated">Last updated: 12 August 2026</p>
+<p class="updated">Last updated: 28 August 2026</p>
 
 <p>
   YasBudget is a personal budgeting app. This policy explains what it stores,
@@ -47,6 +50,15 @@ This is the content of the app. It is stored in Google Firebase (Cloud
 Firestore) under an identifier unique to your account, and security rules
 prevent any other account from reading it.</p>
 
+<p><strong>Voice entry.</strong> If you choose to use voice entry, YasBudget
+uses your device's microphone to capture the words you speak and sends the
+audio to the speech recognition service provided by your device or operating
+system to convert it into text. Depending on your device and settings, speech
+recognition may be processed on the device or by the speech recognition
+provider's servers. YasBudget does not store or retain your raw audio
+recordings. The resulting text is shown to you for review and editing before
+you choose whether to save it as part of a transaction.</p>
+
 <p><strong>Feedback you send.</strong> If you use the feedback screen, we
 receive what you wrote. If you leave the diagnostics switch on, we also
 receive the app version, your interface language, and your operating system
@@ -65,7 +77,9 @@ sent and do not contain your financial records.</p>
   <li>We do not use it to build a profile of you.</li>
   <li>No third party receives your financial records.</li>
   <li>The app does not read your SMS messages or notifications.</li>
-  <li>The app does not use your microphone, camera, contacts or location.</li>
+  <li>We access your microphone only when you choose to use the voice-entry feature.</li>
+  <li>We do not store your raw microphone audio recordings.</li>
+  <li>The app does not use your camera, contacts or location.</li>
 </ul>
 
 <h2>Where it is stored</h2>
